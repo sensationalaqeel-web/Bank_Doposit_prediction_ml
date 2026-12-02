@@ -1,0 +1,20 @@
+================================================================================
+PROJECT LINKS AND REPOSITORY REFERENCES
+================================================================================
+
+1. Dataset Source Link:
+   UCI Machine Learning Repository - Bank Marketing Dataset:
+   https://archive.ics.uci.edu/dataset/222/bank+marketing
+
+2. Direct Dataset Download Archive:
+   https://archive.ics.uci.edu/static/public/222/bank+marketing.zip
+
+3. Original Foundational Paper (Moro et al., 2014):
+   "A data-driven approach to predict the success of bank telemarketing"
+   https://doi.org/10.1016/j.dss.2014.03.001
+
+4. Project Presentation / Demonstration Video Link:
+   [Student to insert their institution-specific Google Drive / YouTube video link here]
+   Example: https://drive.google.com/file/d/your-presentation-video-link/view
+
+================================================================================

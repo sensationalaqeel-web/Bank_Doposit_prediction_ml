@@ -1,0 +1,60 @@
+================================================================================
+DATASET INFORMATION: UCI BANK MARKETING DATASET
+================================================================================
+
+1. Dataset Title:
+   Bank Marketing Dataset (Portuguese Retail Banking Direct Marketing)
+
+2. Source & Provenance:
+   UCI Machine Learning Repository:
+   https://archive.ics.uci.edu/dataset/222/bank+marketing
+
+3. Original Authors & Citation:
+   S. Moro, P. Cortez, and P. Rita, "A data-driven approach to predict the success of bank telemarketing," 
+   Decision Support Systems, vol. 62, pp. 22-31, Jun. 2014, doi: 10.1016/j.dss.2014.03.001.
+
+4. License:
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+5. Scope and Dimensions:
+   - Total genuine records: 45,211 rows
+   - Original columns: 17 (16 features + 1 target)
+   - Pre-contact independent features used: 15 (6 numerical, 9 categorical)
+   - Excluded feature: 'duration' (call duration in seconds, excluded to prevent post-call target data leakage)
+   - Target variable: 'y' (binary: 'yes' = subscribed, 'no' = did not subscribe)
+
+6. Target Distribution:
+   - 'no':  39,922 instances (88.30%)
+   - 'yes':  5,289 instances (11.70%)
+   - Class Imbalance Ratio: ~7.55 to 1
+
+7. Feature Descriptions (15 Pre-Contact Features):
+   Demographic & Personal:
+   1. age (numeric): Age in years
+   2. job (categorical): Type of occupation ('admin.', 'unknown', 'unemployed', 'management', 'housemaid', 
+      'entrepreneur', 'student', 'blue-collar', 'self-employed', 'retired', 'technician', 'services')
+   3. marital (categorical): Marital status ('married', 'divorced', 'single'; 'divorced' includes widowed)
+   4. education (categorical): Education level ('primary', 'secondary', 'tertiary', 'unknown')
+
+   Financial Status:
+   5. default (categorical): Credit in default ('no', 'yes')
+   6. balance (numeric): Average yearly balance in euros
+   7. housing (categorical): Active housing loan ('no', 'yes')
+   8. loan (categorical): Active personal loan ('no', 'yes')
+
+   Campaign Interaction History:
+   9. contact (categorical): Contact communication type ('cellular', 'telephone', 'unknown')
+   10. day (numeric): Last contact day of the month (1-31)
+   11. month (categorical): Last contact month of year ('jan' through 'dec')
+   12. campaign (numeric): Number of contacts performed during this campaign for this client
+   13. pdays (numeric): Number of days passed after previous campaign contact (-1 means not previously contacted)
+   14. previous (numeric): Number of contacts performed before this campaign for this client
+   15. poutcome (categorical): Outcome of the previous marketing campaign ('unknown', 'other', 'failure', 'success')
+
+8. Critical Methodological Note on Feature Selection:
+   The 'duration' feature represents the elapsed duration of the phone call in seconds. 
+   As documented by Moro et al. (2014) and UCI guidelines, call duration is unknown prior to dialing 
+   the customer and heavily correlates with the outcome (duration=0 directly implies y='no'). 
+   To construct a valid pre-campaign decision tool that helps bankers decide WHOM to call before dialing, 
+   'duration' must be strictly discarded.
+================================================================================

@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,Specificity,F1-Score,ROC-AUC,PR-AUC
+Baseline (Dummy),0.883,0.0,0.0,1.0,0.0,0.5,0.117
+Logistic Regression,0.7538,0.267,0.6326,0.7699,0.3755,0.7705,0.4154
+Decision Tree,0.832,0.3612,0.5671,0.8671,0.4413,0.7601,0.3883
+Random Forest,0.8003,0.3211,0.6345,0.8222,0.4264,0.7913,0.4469
+K-Nearest Neighbors,0.8932,0.6675,0.1745,0.9885,0.2767,0.7373,0.3851
+Support Vector Machine,0.8925,0.6633,0.1651,0.9889,0.2644,0.7703,0.4109
+XGBoost,0.8153,0.3442,0.6389,0.8387,0.4474,0.8006,0.4591

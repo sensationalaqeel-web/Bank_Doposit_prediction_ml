@@ -1,0 +1,8 @@
+Model,Best Parameters,CV ROC-AUC,Training Time (s)
+Baseline (Dummy),None (Default / Baseline),0.5,0.01
+Logistic Regression,{'C': 0.1},0.7642978958726813,4.51
+Decision Tree,"{'max_depth': 8, 'min_samples_leaf': 20}",0.7623660362027401,1.57
+Random Forest,"{'max_depth': 12, 'min_samples_leaf': 20, 'n_estimators': 100}",0.7880422095613256,14.87
+K-Nearest Neighbors,"{'n_neighbors': 15, 'weights': 'distance'}",0.7342763758285332,11.64
+Support Vector Machine,{'estimator__C': 0.01},0.7638316814140302,3.2
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 4, 'n_estimators': 150}",0.7943820534257352,6.05
