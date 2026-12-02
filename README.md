@@ -220,14 +220,3 @@ Feature importance analysis extracted from the tuned XGBoost model reveals:
 
 ---
 
-## 9. Viva & Demonstration Defense Guide
-
-During your presentation or viva, be ready to address the following key points:
-1. **Why was `duration` excluded?**  
-   *Answer*: Call duration is only known *after* a phone call concludes. If our system is to decide *whom to call tomorrow morning*, duration is impossible to know beforehand. Retaining it causes post-contact target leakage.
-2. **Why is Accuracy not the primary evaluation metric?**  
-   *Answer*: The target class has an 88.3% / 11.7% class imbalance. A trivial dummy model predicting 'no' for every client attains 88.30% accuracy, but captures 0 subscribers. We prioritize ROC-AUC, PR-AUC, Recall, and F1-score.
-3. **How did you prevent data leakage in preprocessing?**  
-   *Answer*: Preprocessing scalers (StandardScaler) and encoders (OneHotEncoder) were fitted *strictly on the 70% training split*. The test set was transformed out-of-sample without influencing transformer parameters.
-4. **Why did XGBoost and Random Forest outperform other models?**  
-   *Answer*: Tree ensembles effectively capture non-linear thresholds and complex multi-feature interactions across mixed categorical and numerical variables without requiring Gaussian distribution assumptions.
